@@ -1,0 +1,32 @@
+{
+  "agents": [
+    {
+      "id": "1",
+      "name": "John",
+      "password": "1234",
+      "level": "Agent",
+      "balance": 100
+    },
+    {
+      "id": "2",
+      "name": "Mark",
+      "password": "1234",
+      "level": "Agent",
+      "balance": 273
+    },
+    {
+      "id": "3",
+      "name": "Georgina",
+      "password": "1234",
+      "level": "Agent",
+      "balance": 200
+    },
+    {
+      "id": "4",
+      "name": "Anahita",
+      "password": "1234",
+      "level": "Agent",
+      "balance": 210
+    }
+  ]
+}
